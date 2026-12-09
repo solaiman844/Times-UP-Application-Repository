@@ -1,0 +1,33 @@
+﻿{
+  "format": "mathlab-backup",
+  "version": 1,
+  "learner": "Demo-Student",
+  "exportedAt": "2026-11-05T08:00:00.000Z",
+  "data": {
+    "studentProfile": {"name": "Demo Student", "gender": "prefer_not_to_say"},
+    "attempts": [
+      {"a": 6, "b": 7, "level": 1, "given": 40, "seconds": 3.5, "mode": "practice", "session": "demo-practice-1", "date": "2026-11-05T07:00:00.000Z", "hinted": false}
+    ],
+    "completed": ["demo-practice-1"],
+    "highestUnlocked": 1,
+    "adventureHighestUnlocked": 2,
+    "adventureStars": {"1": 2},
+    "sessionProgress": {"1": 1},
+    "sessionRecords": [
+      {
+        "id": "demo-diagnostic-1",
+        "session": 1,
+        "sector": "diagnostic",
+        "date": "2026-11-05T07:30:00.000Z",
+        "seconds": 24,
+        "points": 0,
+        "hints": 0,
+        "answers": [
+          {"item": 0, "a": 2, "b": 4, "answer": 6, "expected": 8, "correct": false, "hinted": false, "seconds": 8, "prompt": "Find the product. 2 × 4", "explanation": "2 groups of 4 make 8."},
+          {"item": 1, "answer": 3, "expected": 3, "correct": true, "hinted": false, "seconds": 24, "prompt": "Find the missing factor: 3 × ? = 9", "explanation": "3 × 3 = 9."}
+        ]
+      }
+    ],
+    "sessionDrafts": {}
+  }
+}

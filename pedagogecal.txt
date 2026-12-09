@@ -1,0 +1,1693 @@
+Overall Design Requirements (apply to every session) 
+• Navigation. The home screen shows the app logo with the Enter,  Exit, and 
+Settings buttons. Enter opens the menu: Session 1, Session 2, Session 3, 
+Session 5, Session 6, Session 4, Session 7&8 (recommended learning order), 
+and Multiplication Table. 
+• Session flow. Each session follows five steps: Diagnostic / Pre-assessment 
+(5–7 min), Learn, Explore, Simulate, and Play (8–10 min each). Sessions 7&8 
+use Easy, Average, and Hard group levels. 
+• Locking. The game of a session unlocks after its tutorial (or training); the next 
+session unlocks after the Play step, subject to the learning progression rules. 
+• Vertical form. Problems with 2 or more digits in Sessions 2, 3, 5, 6, 4, and 7&8 
+appear in vertical (stacked) form, not on one line. 
+• Hints, feedback, and retries. Do not reveal the correct answer before 
+submission. Show feedback after submission. Incorrect attempts never block 
+progress; pupils may use Hint, Try Again, and Review Answers. 
+• Points. Correct answer: 10 points; correct after a hint: 5 points; completing a 
+level: 5 bonus points; incorrect answer: no deduction. Points are awarded 
+once per item only, after the answer is checked. 
+• English–Filipino switch (upper-right). Translate all appropriate screen text 
+(instructions, lesson content, questions, hints, explanations, feedback, results) 
+into natural, learner-friendly Filipino. English returns the text to English; 
+Bilingual shows both. Keep math symbols, numbers, choices, layout, controls, 
+and activity features unchanged. Switching languages must not reset 
+answers, score, current page/question/level, selections, simulation values, or 
+progress. The Listen feature uses the selected language when supported. 
+• Records. Save answers, scores, hints used, time, and progress to the pupil’s 
+session record (and the group record in Sessions 7&8). Every button (Hint, 
+Submit, Check, Reset, Previous, Next, Listen, Try Again, Continue) must 
+perform its intended function. 
+• Mathematical accuracy. Every model, step, equation, and answer shown on 
+the same screen must agree. Products stay within 1 000 000. 
+Page 1 
+Page 2 
+Item Banks for Sessions 7&8 (the app shows each item in vertical form) 
+Annex A — Easy level (20 items) 
+Week Weeks 7–8  
+Session Session 1 – Multiplication Table 
+Learning 
+Competency 
+Chunk 
+Multiplication Table 1 to 12 (recalling basic multiplication facts) 
+Learning 
+Objective 
+At the end of Session 1, the pupils should be able to: 
+a. Recall the multiplication facts of 1 to 12 with at least 80% accuracy in a short 
+assessment. 
+b. Explain multiplication as equal groups and use patterns (skip counting, arrays, fact 
+families) to find a product. 
+c. Demonstrate persistence and active participation by completing the tutorial, using 
+hints when needed, and finishing the game respectfully. 
+DIAGNOSTIC / 
+PRE
+ASSESSMENT 
+Screen title: Facts Detective — What Do You Remember? 
+Purpose: DISTINGUISH the pupils’ prior knowledge of basic multiplication facts and 
+identify the tables that need review. 
+Time: 5–7 min 
+A. Screen layout and appearance 
+• Show the app logo, then the session screen opened from Enter → the Session menu. 
+• Display a white rounded question card with the title “Facts Detective”, the instruction 
+“Let’s find out which multiplication facts you already know!”, a five-question progress 
+indicator, and a score counter. 
+• Display one question at a time with four answer choices, a Hint button, and a Submit 
+Answer button. Do not reveal the correct answer before submission. 
+• After submission, show feedback explaining why the selected answer is correct or 
+incorrect, then enable Next Question. 
+• Provide the English │ Filipino switch (upper-right) and the Bilingual option as 
+described in the Overall Design Requirements; switching languages must not reset 
+answers, score, current page/question, selections, simulation values, or progress. 
+B. Diagnostic questions 
+Question 1 of 5 3 × 4 = ? 
+A. 7     B. 12     C. 10     D. 14 
+Correct answer: B. 12 
+Hint: Think of 3 groups of 4. 
+Feedback: Correct! 3 groups of 4 is 4 + 4 + 4 = 12. 
+Question 2 of 5 5 × 6 = ? 
+A. 25     B. 30     C. 35     D. 36 
+Correct answer: B. 30 
+Hint: Count by 5s six times. 
+Question 3 of 5 7 × 8 = ? 
+A. 54     B. 56     C. 63     D. 64 
+Correct answer: B. 56 
+Hint: Use 7 × 7 = 49, then add one more 7. 
+Question 4 of 5 9 × 4 = ? 
+A. 32     B. 36     C. 40     D. 45 
+Correct answer: B. 36 
+Hint: Try 10 × 4, then subtract 4. 
+Question 5 of 5 12 × 6 = ? 
+A. 66     B. 70     C. 72     D. 76 
+Correct answer: C. 72 
+Hint: Think 10 × 6 and 2 × 6, then add. 
+ 
+Page 3 
+C. How pupils progress 
+• Pupils who answer correctly show existing knowledge; pupils who answer incorrectly 
+receive an explanation after submitting. 
+• The app records which skills need review: facts of 2–5, facts of 6–9, facts of 10–12, 
+and the meaning of multiplication as equal groups. 
+• The diagnostic result is saved to the pupil’s session record (answers, score, response 
+status, time). 
+• All pupils continue to Learn regardless of score; pupils with 3 or more incorrect 
+answers receive extra hints and a recommended review before the game. 
+ 
+LEARN Screen title: Multiplication Table Explorer 
+Purpose: LEARN the multiplication table of 1 to 12 through guided training and a worked 
+example. 
+Time: 8–10 min 
+A. Screen layout and features 
+Home screen: the app logo with the Enter and Exit buttons. Tapping Enter opens the 
+menu: Session 1, Session 2, Session 3, Session 4, Session 5, Session 6, Session 7&8, 
+and Multiplication Table. 
+Session 1 screen (also opened by the Multiplication Table button): a row of number 
+buttons 1 to 12. Tapping a number shows its table, for example tapping 1 shows 1 × 1 up 
+to 1 × 12; it works the same way for the tables of 2 up to 12. 
+Each table is shown line by line (for example 4 × 1 = 4, 4 × 2 = 8 …) in large, readable 
+type, with a Listen button, Previous Table and Next Table buttons, and a Back to 
+Numbers button. 
+A training tracker marks each number button with a check once its table has been 
+opened; a progress line reads, for example, “Tables viewed: 7 of 12.” 
+Sections on the screen: Training, Let’s Solve Together, and the Game (locked until the 
+training is finished). 
+Provide the English │ Filipino switch (upper-right) and the Bilingual option as described in 
+the Overall Design Requirements; switching languages must not reset answers, score, 
+current page/question, selections, simulation values, or progress. 
+B. Training 
+Pupils tap each number and read the multiplication table that appears. They go through 
+the tables 1 to 12 as their training. 
+Pattern tips appear under each table (shown only after the pupil opens it): table of 1 — 
+the number stays the same; table of 2 — doubles; table of 5 — ends in 0 or 5; table of 9 
+— the digits of products from 9 × 1 through 9 × 10 add up to 9 (for 9 × 11 = 99, the digits 
+add to 18); table of 10 — add a zero; table of 11 — repeated digits for 1 to 9 (11 × 3 = 
+33); table of 12 — think 10 × n plus 2 × n. 
+Every table also shows the “turn-around” fact (3 × 4 = 12 and 4 × 3 = 12) to build fact
+family thinking. 
+ 
+C. Let’s Solve Together 
+Sample problem 1 2 × 3 = ? 
+A. 6     B. 10     C. 8 
+Correct answer: A. 6 
+Hint: Make 2 groups of 3, then add: 3 + 3. 
+Feedback: Correct! 2 × 3 means 2 groups of 3, and 3 + 3 = 6. 
+The sample problems in this section are single-digit only; no double-digit numbers yet. 
+If the pupil taps a wrong choice, highlight the choice, show the hint, and let the pupil try 
+again. 
+D. Features and unlocking 
+After the training (all 12 tables opened and Let’s Solve Together answered), the game of 
+the session is unlocked and a “Play Now” button appears. 
+Pupils may reopen any table at any time, even after the game is unlocked. 
+ 
+EXPLORE Screen title: Pattern Workshop — Count It, Build It, Fill It! 
+Purpose: EXPLORE how multiplication facts follow patterns by building arrays and skip 
+counting. 
+Time: 8–10 min 
+A. Screen layout and features 
+Three stations: Skip-Count Strip, Array Builder, and Complete the Row. Each has 
+instructions above it, Check, Hint, and Reset buttons, and a small progress indicator. 
+Give immediate visual feedback (green highlight for correct, soft orange for try again) 
+without revealing the whole answer. Pupils may retry as many times as they like. 
+Provide the English │ Filipino switch (upper-right) and the Bilingual option as described in 
+the Overall Design Requirements; switching languages must not reset answers, score, 
+current page/question, selections, simulation values, or progress. 
+Page 4 
+B. Interactive activity 1 — Skip-Count Strip 
+A number strip from 0 to 60 is shown. The pupil chooses a table (for example 4) and taps 
+the numbers that are landed on when counting by 4: 4, 8, 12, 16 … 
+Each tap draws a jump arc and counts the jumps; the app asks: How many jumps? What 
+number did you land on? Which multiplication fact does this show? (For 5 jumps of 4: 5 × 
+4 = 20.) 
+Hint: Count the same number of steps each time.  
+C. Interactive activity 2 — Array Builder 
+The pupil receives a fact such as 3 × 4 and drags dots into 3 rows of 4 columns. 
+The app asks: How many rows? How many in each row? How many dots altogether? The 
+pupil then taps Turn the Array to see 4 rows of 3 and the fact 4 × 3 = 12. 
+Targets: 3 × 4, 6 × 5, 7 × 3, and 8 × 4 (answers 12, 30, 21, 32). 
+D. Interactive activity 3 — Complete the Row 
+A table row has missing products, for example 6 × 1 = 6, 6 × 2 = __, 6 × 3 = 18, 6 × 4 = 
+__, 6 × 5 = 30, 6 × 6 = __. The pupil types the missing numbers (12, 24, 36). 
+If a product is wrong, the app highlights the neighbors and offers a hint: “Each step in the 
+table of 6 adds 6.” 
+E. Guided discovery question 
+Ask: What do you notice about 3 × 4 and 4 × 3? Expected understanding: the order of the 
+factors can change but the product stays the same (12). 
+ 
+Progress rule: pupils attempt all three stations; incorrect attempts do not block them. The 
+app encourages repeated practice until the pattern is clear. 
+ 
+Correction: The skip-count strip must scale to the selected table and display values up to 
+144 (12 × 12), rather than stopping at 60. 
+SIMULATE Screen title: Multiplication Table Lab — Change It and Watch! 
+Purpose: SIMULATE how a product changes when one factor changes. 
+Time: 8–10 min 
+A. Screen layout and features 
+• A virtual lab shows a large dot array in the center. Two number selectors (plus/minus 
+buttons) set the factors from 1 to 12. 
+• The screen shows at the same time: the array, the repeated addition (4 + 4 + 4), the 
+multiplication equation (3 × 4 = 12), and the turn-around fact (4 × 3 = 12). 
+• Buttons: Try a Challenge, Show a Hint, Check My Answer, and Reset Simulation. The 
+array animates whenever a factor changes. 
+• Provide the English │ Filipino switch (upper-right) and the Bilingual option as 
+described in the Overall Design Requirements; switching languages must not reset 
+answers, score, current page/question, selections, simulation values, or progress. 
+B. Simulation activity — Make the Product 
+• Target: 7 × 6. The pupil sets the selectors to 7 and 6, observes 42 dots, and enters 
+the product in the Check box. 
+• Then the pupil raises the second factor to 7 and observes that the product grows from 
+42 to 49, which is 7 more (one more group of 7). 
+C. Guided simulation challenges 
+• Challenge 1: Make 6 × 7 and check that it gives the same product as 7 × 6 (42). 
+• Challenge 2: Find three different fact pairs with a product of 24 (2 × 12, 3 × 8, 4 × 6). 
+• Challenge 3: Start with 9 × 5 = 45. Change the second factor to 6. How much did the 
+product increase? (9, because one more group of 9.) 
+• Challenge 4: Use the table of 11 to complete 11 × 4 and 11 × 7 (44, 77). 
+• Challenge 5: Explain in your own words what happens to the product when you add 
+one more group. 
+D. Learning feedback 
+• The app updates the array, repeated addition, and equation together so they always 
+agree. 
+• An incorrect answer shows a hint and allows another attempt; a correct answer 
+explains why the product makes sense. 
+• Design detail: the lab must let pupils observe and test values instead of only 
+displaying the answer. 
+PLAY Screen title: Table Quest — Beat the Facts! 
+Purpose: PLAY a game that reinforces and checks recall of the multiplication facts 1 to 
+12. The game is unlocked after the training. 
+Page 5 
+Time: 8–10 min 
+A. Screen layout and features 
+A colorful game map with five levels (two questions each, ten items in all). Show the 
+avatar, total points, current level, and a progress bar. 
+Question types: multiple choice, type-the-answer, and complete-the-fact. Every challenge 
+has a Hint button; the game shows correct/incorrect feedback, Try Again, and Review 
+Answers. 
+Timers are off by default; a gentle “Speed Round” toggle is available in the last level only. 
+Provide the English │ Filipino switch (upper-right) and the Bilingual option as described in 
+the Overall Design Requirements; switching languages must not reset answers, score, 
+current page/question, selections, simulation values, or progress. 
+B. Game rules 
+Correct answer without a hint: 10 points. Correct answer after using a hint: 5 points. 
+Completing a level: 5 bonus points. 
+Incorrect answer: no points deducted; the pupil may try again unless the game rules 
+below say otherwise. 
+Points are awarded only after a submitted answer is checked, and only once per item; 
+repeated submissions must not give duplicate points. 
+All ten items must be attempted to finish the game. 
+C. Example game challenges 
+Question 1 of 10 3 × 4 = ? 
+A. 10     B. 12     C. 14     D. 16 
+Correct answer: B. 12 
+Hint: 3 groups of 4. 
+Question 2 of 10 5 × 6 = ? 
+A. 25     B. 30     C. 35     D. 40 
+Correct answer: B. 30 
+Question 3 of 10 Complete the fact: 7 × __ = 56 
+A. 6     B. 7     C. 8     D. 9 
+Correct answer: C. 8 
+Hint: Count by 7s until you reach 56. 
+Question 4 of 10 9 × 6 = ? 
+A. 48     B. 54     C. 56     D. 63 
+Correct answer: B. 54 
+Hint: 9 × 6 is 10 × 6 minus 6. 
+Question 5 of 10 12 × 11 = ? 
+A. 122     B. 121     C. 132     D. 144 
+Correct answer: C. 132 
+Hint: 12 × 11 is 12 × 10 plus 12. 
+Levels 1 to 5 follow this progression: tables 1–3 → tables 4–5 → tables 6–7 → tables 8–9 
+→ tables 10–12 (two items per level). 
+D. Final results screen 
+Total correct answers, points earned, and time used. 
+Badge: “Table Master” for completing the game. 
+Skills mastered and skills to review, stated in simple, encouraging language (never 
+negative labels). 
+Buttons: Review Answers │ Try Again │ Continue to Session 2, subject to the app’s 
+learning progression rules. 
+Completion message — English: Congratulations, Table Master! You know your 
+multiplication facts. Get ready to multiply bigger numbers. 
+ 
+E. Assessment and feedback 
+Compare the diagnostic score with the game results to check improvement; the results 
+screen lists which tables (2–5, 6–9, 10–12) still need practice. 
+Pupils who miss several facts from one table group are sent back to those tables in 
+Training and to Pattern Workshop before Session 2. 
+ 
+REVISED PLAY ITEM BANK — use this complete 10-item set in place of the earlier 
+sample list. Preserve the five-level progression (two items per level), with no repeated 
+diagnostic items. 
+Level 1 (tables 1–3): 2 × 7 = 14; 3 × 8 = 24. 
+Level 2 (tables 4–5): 4 × 6 = 24; 5 × 9 = 45. 
+Level 3 (tables 6–7): 6 × 8 = 48; 7 × 9 = 63. 
+Level 4 (tables 8–9): 8 × 7 = 56; 9 × 9 = 81. 
+Level 5 (tables 10–12): 11 × 8 = 88; 12 × 7 = 84. 
+Use plausible distractors, provide a hint and explanation after each submission, and let 
+every pupil attempt all ten items. The English–Filipino switch must preserve progress. 
+Note: the complete bank above replaces conflicting examples earlier in this cell. 
+Week Weeks 7–8  
+Page 6 
+Session Session 2 – Multiplying Without Regrouping 
+Learning 
+Competency 
+Chunk 
+Multiplying 2- to 3-digit numbers by a 1-digit number without regrouping 
+Learning 
+Objective 
+At the end of Session 2, the pupils should be able to: 
+a. Explain that “without regrouping” means no carrying is needed because every digit 
+product is less than 10, with at least 80% accuracy in a short assessment. 
+b. Multiply 2- to 3-digit numbers by a 1-digit number without regrouping and answer at 
+least 8 out of 10 game items correctly. 
+c. Demonstrate persistence and active participation by following the tutorial, using hints 
+when needed, and completing the game respectfully. 
+DIAGNOSTIC / 
+PRE
+ASSESSMENT 
+Screen title: Place-Value Detective — Ready to Multiply? 
+Purpose: DISTINGUISH the pupils’ readiness for multiplying by 1 digit and identify skills 
+that need review. 
+Time: 5–7 min 
+A. Screen layout and appearance 
+• Show the app logo, then the session screen opened from Enter → the Session menu. 
+• Display a white rounded question card with the title “Place-Value Detective”, the 
+instruction “Let’s see what you know about place value and facts!”, a five-question 
+progress indicator, and a score counter. 
+• Display one question at a time with four answer choices, a Hint button, and a Submit 
+Answer button. Do not reveal the correct answer before submission. 
+• After submission, show feedback explaining why the selected answer is correct or 
+incorrect, then enable Next Question. 
+• Provide the English │ Filipino switch (upper-right) and the Bilingual option as 
+described in the Overall Design Requirements; switching languages must not reset 
+answers, score, current page/question, selections, simulation values, or progress. 
+B. Diagnostic questions 
+Question 1 of 5 2 × 4 = ? 
+A. 6     B. 8     C. 9     D. 12 
+Correct answer: B. 8 
+Hint: 2 groups of 4. 
+Question 2 of 5 What is the value of the digit 2 in 23? 
+A. 2     B. 3     C. 20     D. 200 
+Correct answer: C. 20 
+Hint: The 2 is in the tens place. 
+Feedback: Correct! The 2 is in the tens place, so it is worth 20. 
+Question 3 of 5 3 × 3 = ? 
+A. 6     B. 9     C. 12     D. 33 
+Correct answer: B. 9 
+Question 4 of 5 Which product is 10 or greater? 
+A. 2 × 4     B. 3 × 3     C. 4 × 5     D. 1 × 6 
+Correct answer: C. 4 × 5 
+Hint: Compute each product. 
+Feedback: 4 × 5 = 20 is 10 or greater. Products of 10 or more will need regrouping in 
+Session 3. 
+Question 5 of 5 12 is made of how many tens and ones? 
+A. 1 ten, 2 ones     B. 2 tens, 1 one     C. 12 tens     D. 12 ones 
+Correct answer: A. 1 ten, 2 ones 
+C. How pupils progress 
+• Pupils who answer correctly show existing knowledge; pupils who answer incorrectly 
+receive an explanation after submitting. 
+• The app records which skills need review: basic facts, place value of two-digit 
+numbers, and recognizing products that reach 10 or more. 
+Page 7 
+• The diagnostic result is saved to the pupil’s session record (answers, score, response 
+status, time). 
+• All pupils continue to Learn regardless of score; pupils with 3 or more incorrect 
+answers receive extra hints and a recommended review before the game. 
+LEARN Screen title: WITHOUT REGROUPING — Tutorial and Let’s Solve Together 
+Purpose: LEARN why some multiplication needs no carrying and how to multiply digit by 
+digit. 
+Time: 8–10 min 
+A. Screen layout and features 
+• Session 2 screen titled “WITHOUT REGROUPING” with a Tutorial and the “Let’s 
+Solve Together” section; the game stays locked until the tutorial is finished. 
+• Four short tutorial pages: What “regrouping” means; Multiply the ones; Multiply the 
+tens (and hundreds); Check the product. Include Previous, Next, Listen, and 
+language controls and a lesson progress bar (“Page 2 of 4”). 
+• After each page, one comprehension question must be answered before continuing. 
+Pupils may revisit any page. 
+• Provide the English │ Filipino switch (upper-right) and the Bilingual option as 
+described in the Overall Design Requirements; switching languages must not reset 
+answers, score, current page/question, selections, simulation values, or progress. 
+B. Lesson content 
+Page 1 — What is “without regrouping”? “Without regrouping” means there is no need 
+to carry a number to the next place value, because each multiplication answer is less than 
+10. 
+Page 2 — Multiply the ones. Example 12 × 3 shown in vertical form (12 on top, × 3 
+below). Multiply the ones: 2 × 3 = 6. Write 6 in the ones place. 
+Page 3 — Multiply the tens (and hundreds). 1 × 3 = 3, write 3 in the tens place. 
+Product: 36. Second example 23 × 3: 3 × 3 = 9 and 2 × 3 = 6, so the product is 69. A 3
+digit example: 213 × 3: 9, 3, 6 → 639. 
+Page 4 — Check. Use estimation: 23 × 3 is about 20 × 3 = 60, so 69 is reasonable. 
+Visual behavior: highlight the digit being multiplied, draw an arrow to the product digit it 
+makes, and animate the digit sliding into the answer line. Never show a carry box in this 
+session. 
+C. Let’s Solve Together 
+• The pupils solve examples together with the tutorial, such as 12 × 3 and 23 × 3, 
+where no carrying is needed. 
+• Third example, pupil-led: 21 × 4. The pupil types 4 (ones) and 8 (tens); the app shows 
+84 and explains: 1 × 4 = 4 and 2 × 4 = 8, so no carrying was needed. 
+D. Comprehension check 
+Question 1 Which problem does NOT need carrying? 
+A. 15 × 4     B. 12 × 3     C. 26 × 3     D. 18 × 2 
+Correct answer: B. 12 × 3 
+Hint: Check whether any digit product reaches 10. 
+Feedback: Correct! 2 × 3 = 6 and 1 × 3 = 3, so each product is less than 10. 
+EXPLORE Screen title: Build It, Sort It, Solve It! 
+Purpose: EXPLORE multiplication without regrouping with place-value blocks and sorting 
+tasks. 
+Time: 8–10 min 
+A. Screen layout and features 
+• Three stations: Place-Value Builder, Carry or No Carry?, and Complete the Product. 
+Instructions appear above each station, with Check, Hint, and Reset controls. 
+• Immediate visual feedback without revealing the full answer; pupils may correct 
+mistakes and retry. 
+• Provide the English │ Filipino switch (upper-right) and the Bilingual option as 
+described in the Overall Design Requirements; switching languages must not reset 
+answers, score, current page/question, selections, simulation values, or progress. 
+Page 8 
+B. Interactive activity 1 — Place-Value Builder 
+• The pupil builds 23 × 3 with tens rods and ones cubes: 3 groups of 2 tens and 3 ones. 
+The app asks: How many ones altogether? (9) How many tens altogether? (6) What 
+is the product? (69) 
+• Second target: 32 × 3 (answers 6 ones, 9 tens, product 96). 
+C. Interactive activity 2 — Carry or No Carry? 
+• Cards are dragged into two boxes: No Carrying Needed and Carrying Needed. No 
+carrying: 12 × 3, 23 × 3, 21 × 4, 32 × 3. Carrying (preview of Session 3): 15 × 4 (5 × 4 
+= 20) and 26 × 3 (6 × 3 = 18). 
+• A wrong placement is highlighted with the hint: “Multiply the ones digit first. Is the 
+answer 10 or more?” 
+D. Interactive activity 3 — Complete the Product 
+• The pupil fills the digits of the answer in vertical form for 11 × 5, 24 × 2, and 213 × 3 
+(answers 55, 48, 639). 
+• Hint: Multiply from right to left, one digit at a time. 
+E. Guided discovery question 
+• Ask: How can you tell before multiplying that a problem will not need carrying? 
+Expected understanding: every digit of the number multiplied by the 1-digit number 
+gives a product less than 10. 
+ 
+Progress rule: pupils attempt all three stations; incorrect attempts do not block progress. 
+SIMULATE Screen title: Place-Value Multiplication Lab 
+Purpose: SIMULATE the digit-by-digit steps of multiplying without regrouping and see 
+what changes when a digit changes. 
+Time: 8–10 min 
+A. Screen layout and features 
+• A vertical (stacked) problem is shown in the center with number selectors for each 
+digit of the 2- to 3-digit number and a selector for the 1-digit multiplier. 
+• A Step button animates the multiplication from right to left; each digit product appears 
+under the correct place-value column. 
+• A “Regrouping check” light turns green (“No carrying needed”) or orange (“Carrying 
+needed — see Session 3”) after every change. 
+• Buttons: Try a Challenge, Show a Hint, Check My Answer, Reset Simulation. 
+• Provide the English │ Filipino switch (upper-right) and the Bilingual option as 
+described in the Overall Design Requirements; switching languages must not reset 
+answers, score, current page/question, selections, simulation values, or progress. 
+B. Simulation activity — Make the Product 
+• Start with 23 × 3. The pupil presses Step twice and sees 9 in the ones place and 6 in 
+the tens place, then reads 69. 
+• Then the pupil changes the ones digit 3 to 6 (26 × 3). The light turns orange because 
+6 × 3 = 18. The pupil notes the change and the app says: “Carrying is needed here — 
+you will learn this in Session 3.” 
+C. Guided simulation challenges 
+• Challenge 1: Multiply 12 × 3 and read the product (36). 
+• Challenge 2: Multiply 213 × 3 (639). 
+• Challenge 3: Which number multiplied by 3 gives 69? Set the selectors and test (23). 
+• Challenge 4: Change one digit of 22 × 4 so that carrying is needed (for example 25 × 
+4). 
+• Challenge 5: Explain how the green light helps you. 
+D. Learning feedback 
+• Shaded columns and arrows always match the equation and the answer line. 
+• An incorrect answer shows a hint that points to the column being multiplied and 
+allows another attempt. 
+• Design detail: the lab must help pupils see why the answer is correct, not only display 
+it. 
+ 
+Page 9 
+PLAY Screen title: Falling Numbers — Catch the Product! 
+Purpose: PLAY a falling-numbers game that reinforces multiplying without regrouping. 
+The game is unlocked after the tutorial. 
+Time: 8–10 min 
+A. Screen layout and features 
+• A play field where multiplication problems fall from the top toward a ground line. The 
+pupil types the answer on a number pad and presses Enter before the problem lands. 
+• Only problems that do not need carrying fall, for example 12 × 3 and 23 × 3. A round 
+has 10 problems arranged in five levels. 
+• Speed setting (Slow, Medium) and a Pause button; a problem that lands is returned 
+once later in the round so the pupil can try again. 
+• Avatar, points, level, and progress bar are shown; every problem has a Hint button. 
+• Provide the English │ Filipino switch (upper-right) and the Bilingual option as 
+described in the Overall Design Requirements; switching languages must not reset 
+answers, score, current page/question, selections, simulation values, or progress. 
+B. Game rules 
+• Correct answer without a hint: 10 points. Correct answer after using a hint: 5 points. 
+Completing a level: 5 bonus points. 
+• Incorrect answer: no points deducted; the pupil may try again unless the game rules 
+below say otherwise. 
+• Points are awarded only after a submitted answer is checked, and only once per item; 
+repeated submissions must not give duplicate points. 
+• Falling problems never take away points; the Slow speed is the default for this 
+session. 
+C. Problem bank (all without regrouping) 
+• Levels 1–2 (2-digit × 1-digit): 12 × 3 = 36, 23 × 3 = 69, 21 × 4 = 84, 32 × 3 = 96. 
+• Levels 3–4: 11 × 5 = 55, 24 × 2 = 48, 122 × 3 = 366, 213 × 3 = 639. 
+• Level 5 (3-digit): 321 × 3 = 963, 232 × 3 = 696. 
+D. Final results screen 
+• Total correct answers, points earned, and time used. 
+• Badge: “No-Carry Champion” for completing the game. 
+• Skills mastered and skills to review, stated in simple, encouraging language (never 
+negative labels). 
+• Buttons: Review Answers │ Try Again │ Continue to Session 3, subject to the app’s 
+learning progression rules. 
+• Completion message — English: Congratulations, No-Carry Champion! You 
+multiplied without regrouping. Next, you will learn how to carry. 
+ 
+E. Assessment and feedback 
+• Compare the diagnostic score with the number of problems caught; pupils who miss 
+many are sent to Place-Value Builder or the Lab before Session 3. 
+• Pupils who rush answers receive a reminder to multiply digit by digit and use the Hint. 
+Week Weeks 7–8  
+Session Session 3 – Multiplying With Regrouping 
+Learning 
+Competency 
+Chunk 
+Multiplying 2- to 3-digit numbers by a 1-digit number with regrouping (carrying), shown in 
+vertical form 
+Learning 
+Objective 
+At the end of Session 3, the pupils should be able to: 
+a. Explain that “with regrouping” means carrying to the next place value when a product 
+is 10 or greater, with at least 80% accuracy in a short assessment. 
+b. Multiply 2- to 3-digit numbers by a 1-digit number with regrouping, written in vertical 
+form, and answer at least 8 out of 10 game items correctly. 
+c. Demonstrate persistence and active participation by following each carrying step, 
+using hints when needed, and completing the game respectfully. 
+Page 10 
+DIAGNOSTIC / 
+PRE
+ASSESSMENT 
+Screen title: Carry Detective — Do You Need to Carry? 
+Purpose: DISTINGUISH the pupils’ understanding of place value and recognizing when a 
+product is 10 or greater. 
+Time: 5–7 min 
+A. Screen layout and appearance 
+• Show the app logo, then the session screen opened from Enter → the Session menu. 
+• Display a white rounded question card with the title “Carry Detective”, the instruction 
+“Let’s find out when we need to carry!”, a five-question progress indicator, and a 
+score counter. 
+• Display one question at a time with four answer choices, a Hint button, and a Submit 
+Answer button. Do not reveal the correct answer before submission. 
+• After submission, show feedback explaining why the selected answer is correct or 
+incorrect, then enable Next Question. 
+• Provide the English │ Filipino switch (upper-right) and the Bilingual option as 
+described in the Overall Design Requirements; switching languages must not reset 
+answers, score, current page/question, selections, simulation values, or progress. 
+B. Diagnostic questions 
+Question 1 of 5 4 × 5 = ? 
+A. 9     B. 15     C. 20     D. 25 
+Correct answer: C. 20 
+Hint: 4 groups of 5. 
+Question 2 of 5 Which problem needs carrying? 
+A. 12 × 3     B. 14 × 5     C. 21 × 4     D. 11 × 6 
+Correct answer: B. 14 × 5 
+Hint: Check the ones digit: is 4 × 5 less than 10? 
+Feedback: Correct! 4 × 5 = 20, which is 10 or more. 
+Question 3 of 5 In 20, how many tens are there? 
+A. 0     B. 1     C. 2     D. 20 
+Correct answer: C. 2 
+Question 4 of 5 10 ones is the same as how many tens? 
+A. 1 ten     B. 10 tens     C. 2 tens     D. 0 tens 
+Correct answer: A. 1 ten 
+Question 5 of 5 23 × 3 = ? 
+A. 66     B. 69     C. 72     D. 96 
+Correct answer: B. 69 
+Hint: This one needs no carrying: 3 × 3 = 9 and 2 × 3 = 6. 
+C. How pupils progress 
+• Pupils who answer correctly show existing knowledge; pupils who answer incorrectly 
+receive an explanation after submitting. 
+• The app records which skills need review: basic facts, place value (tens and ones), 
+recognizing products of 10 or more, and multiplying without regrouping. 
+• The diagnostic result is saved to the pupil’s session record (answers, score, response 
+status, time). 
+• All pupils continue to Learn regardless of score; pupils with 3 or more incorrect 
+answers receive extra hints and a recommended review before the game. 
+LEARN Screen title: WITH REGROUPING — Tutorial and Let’s Solve Together 
+Purpose: LEARN how to carry a number to the next place value when the product is 10 
+or greater. 
+Time: 8–10 min 
+A. Screen layout and features 
+• Session 3 screen titled “WITH REGROUPING” with a Tutorial and the “Let’s Solve 
+Together” section; the game stays locked until the tutorial is finished. 
+• All problems are shown in vertical (stacked) form, for example 14 × 5 with 14 on top 
+and × 5 below, and include a small carry box above the tens column. 
+Page 11 
+• Four tutorial pages: Why we regroup; Multiply the ones and carry; Multiply the tens 
+and add the carry; Check the product. Include Previous, Next, Listen, language 
+controls, and a progress bar. 
+• One comprehension question after each page; pupils may revisit any page. 
+• Provide the English │ Filipino switch (upper-right) and the Bilingual option as 
+described in the Overall Design Requirements; switching languages must not reset 
+answers, score, current page/question, selections, simulation values, or progress. 
+B. Lesson content 
+Page 1 — What is “with regrouping”? “With regrouping” means the pupil needs to carry 
+a number to the next place value, because the product is 10 or greater. 
+Page 2 — Multiply the ones and carry. Example 14 × 5 (14 on top, × 5 below). 4 × 5 = 
+20. Write 0 in the ones place and carry 2 (two tens) above the tens column. 
+Page 3 — Multiply the tens and add the carry. 1 × 5 = 5. Add the carried 2: 5 + 2 = 7. 
+Write 7 in the tens place. Product: 70. 
+Page 4 — Check. Estimate: 14 × 5 is about 10 × 5 = 50 and a little more, so 70 is 
+reasonable. You can also check by adding: 14 + 14 + 14 + 14 + 14 = 70. 
+Further worked examples: 26 × 3 = 78 (6 × 3 = 18, write 8 carry 1; 2 × 3 = 6, plus 1 = 7). 
+38 × 4 = 152 (8 × 4 = 32, write 2 carry 3; 3 × 4 = 12, plus 3 = 15). 125 × 6 = 750 (5 × 6 = 
+30, write 0 carry 3; 2 × 6 = 12, plus 3 = 15, write 5 carry 1; 1 × 6 = 6, plus 1 = 7). 
+C. Let’s Solve Together 
+• The pupils simulate the carrying step by step on the screen using 14 × 5 (14 on top, × 
+5 below): tap Step 1 to multiply the ones, drag the 2 into the carry box, tap Step 2 to 
+multiply the tens, add the carry, and read 70. 
+• The pupil then completes 15 × 4 with the same steps (5 × 4 = 20, write 0 carry 2; 1 × 
+4 = 4, plus 2 = 6; product 60). 
+D. Comprehension check 
+Question 1 What is the product of 14 × 5? 
+A. 60     B. 65     C. 70     D. 75 
+Correct answer: C. 70 
+Hint: Multiply the ones, carry, then multiply the tens and add the carry. 
+Feedback: Correct! 4 × 5 = 20 (write 0, carry 2); 1 × 5 + 2 = 7, so the product is 70. 
+EXPLORE Screen title: Carry It, Place It, Fix It! 
+Purpose: EXPLORE where the carried digit goes and how to spot carrying mistakes. 
+Time: 8–10 min 
+A. Screen layout and features 
+• Three stations: Carry or Not?, Place the Carry, and Fix the Mistake, each with 
+instructions, Check, Hint, and Reset. 
+• Immediate feedback without revealing the full solution; pupils may retry. 
+• Provide the English │ Filipino switch (upper-right) and the Bilingual option as 
+described in the Overall Design Requirements; switching languages must not reset 
+answers, score, current page/question, selections, simulation values, or progress. 
+B. Interactive activity 1 — Carry or Not? 
+• Pupils sort cards into Carrying Needed and No Carrying Needed: 14 × 5, 26 × 3, 38 × 
+4, 125 × 6 need carrying; 12 × 3, 23 × 3, 213 × 3 do not. 
+• Hint: Check each digit product. Is any of them 10 or more? 
+C. Interactive activity 2 — Place the Carry 
+• In a vertical problem 36 × 4, the pupil multiplies the ones (6 × 4 = 24), writes 4, and 
+drags the carried 2 into the carry box above the tens. Then multiplies the tens (3 × 4 = 
+12), adds the carry (14), and reads the product 144. 
+• If the carry is dropped in the wrong column, the app shakes the box and offers a hint: 
+“The carried tens go above the tens column.” 
+D. Interactive activity 3 — Fix the Mistake 
+• A worked problem has an error: 14 × 5 = 20 (the pupil forgot to multiply the tens). 
+Another: 26 × 3 = 68 (the carry was not added). The pupil taps the step that is wrong 
+and re-enters the correct digits (70 and 78). 
+• Hint: Did the solver add the carried number after multiplying the tens? 
+Page 12 
+E. Guided discovery question 
+• Ask: Why do we add the carried number only after multiplying the next digit? 
+Expected understanding: the carried amount belongs to the next place value, so it is 
+added to that digit’s product. 
+ 
+Progress rule: all three stations must be attempted; incorrect attempts do not block 
+progress. 
+SIMULATE Screen title: Carrying Lab — Watch the Regrouping Happen 
+Purpose: SIMULATE the carrying process step by step in vertical form and observe how 
+each carry affects the product. 
+Time: 8–10 min 
+A. Screen layout and features 
+• A vertical (stacked) problem is displayed in the center with a carry row above the 
+number. The pupil chooses the multiplicand (2–3 digits) and the multiplier (1 digit) 
+with number selectors. 
+• A Step button runs one step at a time: multiply a digit, write the ones, show the carry 
+moving up, add the carry, and write the next digit. A speed slider and Replay button 
+are included. 
+• A side panel lists the steps in words (Multiply ones; Write 0, carry 2; Multiply tens; 
+Add the carry). 
+• Buttons: Try a Challenge, Show a Hint, Check My Answer, Reset Simulation. 
+• Provide the English │ Filipino switch (upper-right) and the Bilingual option as 
+described in the Overall Design Requirements; switching languages must not reset 
+answers, score, current page/question, selections, simulation values, or progress. 
+B. Simulation activity — Carry Step by Step 
+• Target 14 × 5. Step 1: 4 × 5 = 20 → write 0, carry 2. Step 2: 1 × 5 = 5, plus 2 = 7 → 
+write 7. Product 70. 
+• The pupil can predict each step first, then press Step to check the prediction. 
+C. Guided simulation challenges 
+• Challenge 1: 26 × 3 (answer 78). 
+• Challenge 2: 38 × 4 (answer 152). 
+• Challenge 3: 125 × 6 (answer 750) — two carries. 
+• Challenge 4: Change the multiplier in 38 × 4 to 5 and compare the carries (38 × 5 = 
+190: 8 × 5 = 40, write 0 carry 4; 3 × 5 = 15, plus 4 = 19). 
+• Challenge 5: Explain how many carries happen in 125 × 6 and where they go. 
+D. Learning feedback 
+• If a pupil misplaces a digit, the app highlights the column and gives a hint without 
+revealing the answer. 
+• After each correct step the app explains why: for example “20 is 2 tens and 0 ones, 
+so write 0 and carry 2.” 
+• Design detail: the carry must always appear in the correct place-value column. 
+PLAY Screen title: Carry Quest — Regroup and Win! 
+Purpose: PLAY a game that reinforces multiplication with regrouping. The game is 
+unlocked after the tutorial. 
+Time: 8–10 min 
+A. Screen layout and features 
+• A game map with five levels (two items each; ten items). Show the avatar, points, 
+level, and progress bar. 
+• Every problem is displayed in vertical form (for example 14 × 5), as in the tutorial, with 
+answer boxes and a carry box for each column. All problems need carrying. 
+• Hint, Submit Answer, Try Again, and Review Answers are available on every item. 
+• Provide the English │ Filipino switch (upper-right) and the Bilingual option as 
+described in the Overall Design Requirements; switching languages must not reset 
+answers, score, current page/question, selections, simulation values, or progress. 
+B. Game rules 
+• Correct answer without a hint: 10 points. Correct answer after using a hint: 5 points. 
+Completing a level: 5 bonus points. 
+Page 13 
+• Incorrect answer: no points deducted; the pupil may try again unless the game rules 
+below say otherwise. 
+• Points are awarded only after a submitted answer is checked, and only once per item; 
+repeated submissions must not give duplicate points. 
+• All ten items must be attempted to finish the game. 
+C. Problem bank (all with regrouping) 
+• Level 1: 14 × 5 = 70, 27 × 3 = 81. 
+• Level 2: 36 × 4 = 144, 48 × 2 = 96. 
+• Level 3: 56 × 3 = 168, 75 × 4 = 300. 
+• Level 4: 89 × 5 = 445, 125 × 6 = 750. 
+• Level 5: 138 × 4 = 552, 207 × 8 = 1 656. 
+D. Final results screen 
+• Total correct answers, points earned, and time used. 
+• Badge: “Regrouping Hero” for completing the game. 
+• Skills mastered and skills to review, stated in simple, encouraging language (never 
+negative labels). 
+• Buttons: Review Answers │ Try Again │ Continue to Session 4, subject to the app’s 
+learning progression rules. 
+• Completion message — English: Congratulations, Regrouping Hero! You can multiply 
+with regrouping. Next, try the square method. 
+ 
+E. Assessment and feedback 
+• Use the diagnostic score and the game results to check improvement; the results 
+screen shows whether errors were in the digit product, the carry, or the addition of the 
+carry. 
+• Pupils with carrying errors return to Place the Carry and Fix the Mistake in Explore. 
+Week Weeks 7–8 
+Session Session 5 – Multiplying 3–4 Digit Numbers by 1 Digit 
+Learning 
+Competency 
+Chunk 
+Multiplying 3- to 4-digit numbers by a 1-digit number, with and without regrouping 
+Learning 
+Objective 
+At the end of Session 5, the pupils should be able to: 
+a. Explain how to multiply a 3- to 4-digit number by a 1-digit number in vertical form with 
+at least 80% accuracy in a short assessment. 
+b. Solve at least 8 out of 10 problems of 3- to 4-digit numbers multiplied by 1 digit, 
+written in vertical form. 
+c. Demonstrate persistence and active participation by following the tutorial, using hints 
+when needed, and completing the game respectfully. 
+DIAGNOSTIC / 
+PRE
+ASSESSMENT 
+Screen title: Big Number Detective — Can You Multiply More Digits? 
+Purpose: DISTINGUISH the pupils’ readiness for multiplying 3- to 4-digit numbers by 1 
+digit. 
+Time: 5–7 min 
+A. Screen layout and appearance 
+Show the app logo, then the session screen opened from Enter → the Session menu. 
+Display a white rounded question card with the title “Big Number Detective”, the 
+instruction “Let’s see how ready you are for bigger numbers!”, a five-question progress 
+indicator, and a score counter. 
+Display one question at a time with four answer choices, a Hint button, and a Submit 
+Answer button. Do not reveal the correct answer before submission. 
+After submission, show feedback explaining why the selected answer is correct or 
+incorrect, then enable Next Question. 
+Provide the English │ Filipino switch (upper-right) and the Bilingual option as described in 
+the Overall Design Requirements; switching languages must not reset answers, score, 
+current page/question, selections, simulation values, or progress. 
+B. Diagnostic questions 
+Question 1 of 5 5 × 9 = ? 
+A. 35     B. 40     C. 45     D. 54 
+Correct answer: C. 45 
+Hint: Count by 5s nine times, or use 10 × 5 minus 5. 
+Page 14 
+Question 2 of 5 7 × 9 + 4 = ? 
+A. 63     B. 65     C. 67     D. 70 
+Correct answer: C. 67 
+Hint: First 7 × 9 = 63, then add the carried 4. 
+Question 3 of 5 In 675 × 9, 5 × 9 = 45. What do you write and carry? 
+A. Write 4, carry 5     B. Write 5, carry 4     C. Write 45, carry 0     D. Write 9, carry 5 
+Correct answer: B. Write 5, carry 4 
+Hint: Write the ones digit; carry the tens digit. 
+Question 4 of 5 In the number 4 619, what is the value of the digit 6? 
+A. 6     B. 60     C. 600     D. 6 000 
+Correct answer: C. 600 
+Question 5 of 5 What is 300 × 8? 
+A. 240     B. 2 400     C. 24 000     D. 800 
+Correct answer: B. 2 400 
+Hint: 3 × 8 = 24, then add two zeros. 
+C. How pupils progress 
+Pupils who answer correctly show existing knowledge; pupils who answer incorrectly 
+receive an explanation after submitting. 
+The app records which skills need review: basic facts, carrying, place value up to 
+thousands, and estimation. 
+The diagnostic result is saved to the pupil’s session record (answers, score, response 
+status, time). 
+All pupils continue to Learn regardless of score; pupils with 3 or more incorrect answers 
+receive extra hints and a recommended review before the game. 
+LEARN Screen title: Multiplying 3–4 Digit Numbers Times 1 Digit — Tutorial 
+Purpose: LEARN to multiply 3- to 4-digit numbers by a 1-digit number in vertical form. 
+Time: 8–10 min 
+A. Screen layout and features 
+• Session 5 screen titled “Multiplying 3–4 digit numbers times 1 digit” with a Tutorial 
+and the “Let’s Solve Together” section. The game is unlocked after the tutorial. 
+• Four tutorial pages: Set up in vertical form; Multiply from right to left and carry; Four
+digit numbers; Check with estimation. Include Previous, Next, Listen, language 
+controls, and a progress bar. 
+• One comprehension question after each page; pupils may revisit any page. 
+• Provide the English │ Filipino switch (upper-right) and the Bilingual option as 
+described in the Overall Design Requirements; switching languages must not reset 
+answers, score, current page/question, selections, simulation values, or progress. 
+B. Lesson content 
+Page 1 — Set up. Write the numbers in vertical form (675 on top, × 9 below), lining up 
+the ones. 
+Page 2 — Worked example 675 × 9. Ones: 5 × 9 = 45, write 5, carry 4. Tens: 7 × 9 = 63, 
+plus 4 = 67, write 7, carry 6. Hundreds: 6 × 9 = 54, plus 6 = 60, write 60. Product: 6 075. 
+Page 3 — Four-digit example 1 248 × 3. 8 × 3 = 24, write 4 carry 2; 4 × 3 = 12, plus 2 = 
+14, write 4 carry 1; 2 × 3 = 6, plus 1 = 7; 1 × 3 = 3. Product: 3 744. 
+Page 4 — Check. Estimate 675 × 9 ≈ 700 × 9 = 6 300, so 6 075 is reasonable. 
+ 
+C. Let’s Solve Together 
+• The pupils solve 675 × 9 together with the tutorial in vertical form, entering each digit 
+and carry in the boxes. 
+• Pupil-led example: 408 × 7 — 8 × 7 = 56 (write 6, carry 5); 0 × 7 = 0, plus 5 = 5; 4 × 7 
+= 28. Product: 2 856. 
+D. Comprehension check 
+Question 1 What is 345 × 6? 
+A. 2 060     B. 2 070     C. 2 170     D. 2 270 
+Correct answer: B. 2 070 
+Hint: 5 × 6 = 30; 4 × 6 = 24 plus 3 = 27; 3 × 6 = 18 plus 2 = 20. 
+Feedback: Correct! 345 × 6 = 2 070. 
+EXPLORE Screen title: Digit by Digit — Build It, Estimate It, Fix It! 
+Purpose: EXPLORE how digits and carries work in larger numbers. 
+Time: 8–10 min 
+Page 15 
+A. Screen layout and features 
+• Three stations: Digit Builder, Estimate First, and Error Detective, with instructions, 
+Check, Hint, and Reset on each. 
+• Feedback is immediate but does not reveal the full answer; pupils may retry. 
+• Provide the English │ Filipino switch (upper-right) and the Bilingual option as 
+described in the Overall Design Requirements; switching languages must not reset 
+answers, score, current page/question, selections, simulation values, or progress. 
+B. Interactive activity 1 — Digit Builder 
+• The pupil fills a vertical problem, 736 × 7, one column at a time: 6 × 7 = 42 (2, carry 
+4); 3 × 7 = 21, plus 4 = 25 (5, carry 2); 7 × 7 = 49, plus 2 = 51. Product 5 152. 
+• The app highlights the active column and asks, “What do you write? What do you 
+carry?” 
+C. Interactive activity 2 — Estimate First 
+• The pupil rounds the first number and multiplies to estimate: 675 × 9 ≈ 700 × 9 = 6 
+300; 3 572 × 5 ≈ 3 600 × 5 = 18 000. 
+• Then the pupil chooses which exact answer is closest to the estimate (for 3 572 × 5: 
+17 860 vs 1 786 vs 178 600 → 17 860). 
+D. Interactive activity 3 — Error Detective 
+• A solved problem shows 675 × 9 = 6 035. The pupil finds the mistake: the carry of 4 
+was not added to 63 in the tens column (correct product: 6 075). 
+• A second solved problem, 507 × 8 = 4 506, has the carry of 5 added to the hundreds 
+column instead of the tens column; the correct product is 4 056. 
+• Hint: Check each column: digit product plus the carry from the right. 
+E. Guided discovery question 
+• Ask: How does estimating help you check your answer? Expected understanding: an 
+estimate shows whether the exact answer has about the right size. 
+ 
+Progress rule: all three stations must be attempted; incorrect attempts do not block 
+progress. 
+SIMULATE Screen title: Place-Value Multiplier Lab 
+Purpose: SIMULATE column-by-column multiplication of larger numbers with carries and 
+estimation. 
+Time: 8–10 min 
+A. Screen layout and features 
+• A vertical problem appears in the center with selectors for each digit of a 3- to 4-digit 
+number and for the 1-digit multiplier. 
+• A Step button runs one column at a time; digit product, carry, and written digit appear 
+in separate lines. An estimate bar shows the rounded product beside the exact one. 
+• Buttons: Try a Challenge, Show a Hint, Check My Answer, Reset Simulation. 
+• Provide the English │ Filipino switch (upper-right) and the Bilingual option as 
+described in the Overall Design Requirements; switching languages must not reset 
+answers, score, current page/question, selections, simulation values, or progress. 
+B. Simulation activity — Run the Problem 
+• Target 675 × 9. The pupil predicts each column, presses Step, and compares with the 
+app: 5 (carry 4), 7 (carry 6), 60 → 6 075. The estimate bar shows 6 300. 
+• The pupil then raises the multiplier from 9 to 8 to see how the carries change (675 × 8 
+= 5 400). 
+C. Guided simulation challenges 
+• Challenge 1: 1 248 × 3 = 3 744. 
+• Challenge 2: 2 306 × 4 = 9 224 (a zero in the tens place, with carries in the ones and 
+hundreds columns). 
+• Challenge 3: 4 619 × 6 = 27 714. 
+• Challenge 4: Using the digits 9, 8, 7, 5 and the multiplier 9, which arrangement gives 
+the largest product? (9 875 × 9 = 88 875) 
+• Challenge 5: Explain how many carries happen in 9 875 × 9 (three carries: 4, 6, and 
+7). 
+Page 16 
+D. Learning feedback 
+• Each step is explained in words. An incorrect step shows a hint pointing to the column 
+and allows another attempt. 
+• Design detail: the exact answer, the estimate, and the vertical form always stay in 
+agreement. 
+PLAY Screen title: Apple Tree Game — Grow Your Tree! 
+Purpose: PLAY a game in which every correct answer makes a seed grow into an apple 
+tree. The game is unlocked after the tutorial. 
+Time: 8–10 min 
+A. Screen layout and features 
+The problems are shown in vertical form, the same as the example (675 over × 9), not 
+written on one line (675 × 9). The pupil enters each answer digit in boxes. 
+Every correct answer makes the seed grow into an apple tree (seed → sprout → stem → 
+leaves → … → apples). The game has 3 lives, shown as hearts; the tree stops growing 
+when the 3 lives are used up. 
+The game has 10 items arranged in five levels of two items each. The results screen 
+opens only after all ten items have been attempted. 
+Hint, Submit Answer, and Review Answers buttons are available; a wrong answer gives 
+feedback and a hint; lives are cosmetic only and never block progress. 
+Provide the English │ Filipino switch (upper-right) and the Bilingual option as described in 
+the Overall Design Requirements; switching languages must not reset answers, score, 
+current page/question, selections, simulation values, or progress. 
+B. Game rules 
+Correct answer without a hint: 10 points. Correct answer after using a hint: 5 points. 
+Completing a level: 5 bonus points. 
+Incorrect answer: no points deducted; the pupil may try again unless the game rules 
+below say otherwise. 
+Points are awarded only after a submitted answer is checked, and only once per item; 
+repeated submissions must not give duplicate points. 
+A wrong answer uses one life but never deducts points. When 3 lives are used up, the 
+tree stops growing and the pupil sees Review Answers, then may press Try Again for a 
+new seed (a fresh set of 3 lives). 
+C. Problem bank (10 items, vertical form) 
+1) 213 × 4 = 852      2) 345 × 6 = 2 070      3) 428 × 5 = 2 140      4) 507 × 8 = 4 056 
+5) 736 × 7 = 5 152      6) 1 248 × 3 = 3 744      7) 2 306 × 4 = 9 224      8) 3 572 × 5 = 17 
+860 
+9) 4 619 × 6 = 27 714      10) 9 875 × 9 = 88 875 
+D. Final results screen 
+Total correct answers, points earned, and time used. 
+Badge: “Apple Tree Grower” for completing the game. 
+Skills mastered and skills to review, stated in simple, encouraging language (never 
+negative labels). 
+A picture of the tree at its final stage (growth reflects the number of correct answers). 
+Buttons: Review Answers │ Try Again │ Continue to Session 6, subject to the app’s 
+learning progression rules. 
+Completion message — English: Congratulations, Apple Tree Grower! Your tree is full of 
+apples. 
+ 
+E. Assessment and feedback 
+Compare the diagnostic with the number of correct answers; the results screen indicates 
+whether errors were in digit products, carries, or zeros. 
+Pupils who lose all lives early return to Digit Builder and the Lab before Session 6. 
+ 
+REVISED PLAY ITEM BANK — use these ten new items so Play does not repeat the 
+examples already used earlier in Session 5. Each item is shown vertically. 
+Level 1: 426 × 2 = 852; 314 × 3 = 942. 
+Level 2: 527 × 4 = 2 108; 638 × 3 = 1 914. 
+Level 3: 746 × 5 = 3 730; 1 427 × 4 = 5 708. 
+Level 4: 2 584 × 3 = 7 752; 3 648 × 5 = 18 240. 
+Level 5: 5 276 × 6 = 31 656; 8 493 × 7 = 59 451. 
+These items are a replacement bank; verify the level’s carry count and answer key before 
+release. Incorrect answers trigger a hint and retry, never a lost turn or blocked progress. 
+Week Weeks 7–8   
+Session Session 6 – 3–4 Digit × 2 Digit 
+Page 17 
+Learning 
+Competency 
+Chunk 
+Multiplying 3- to 4-digit numbers by 2-digit numbers using partial products 
+Learning 
+Objective 
+At the end of Session 6, the pupils should be able to: 
+a. Explain how partial products are formed and added when multiplying by a 2-digit 
+number, with at least 80% accuracy in a short assessment. 
+b. Solve at least 8 out of 10 problems on 3- to 4-digit numbers multiplied by 2 digits, 
+including finding a missing digit. 
+c. Demonstrate persistence and active participation by following the tutorial, using hints 
+when needed, and completing the game respectfully. 
+DIAGNOSTIC / 
+PRE
+ASSESSMENT 
+Screen title: Partial Product Detective — Ready for 2-Digit Multipliers? 
+Purpose: DISTINGUISH the pupils’ readiness for multiplying by a 2-digit number. 
+Time: 5–7 min 
+A. Screen layout and appearance 
+• Show the app logo, then the session screen opened from Enter → the Session menu. 
+• Display a white rounded question card with the title “Partial Product Detective”, the 
+instruction “Let’s see what you know before multiplying by 2 digits!”, a five-question 
+progress indicator, and a score counter. 
+• Display one question at a time with four answer choices, a Hint button, and a Submit 
+Answer button. Do not reveal the correct answer before submission. 
+• After submission, show feedback explaining why the selected answer is correct or 
+incorrect, then enable Next Question. 
+• Provide the English │ Filipino switch (upper-right) and the Bilingual option as 
+described in the Overall Design Requirements; switching languages must not reset 
+answers, score, current page/question, selections, simulation values, or progress. 
+B. Diagnostic questions 
+Question 1 of 5 238 × 4 = ? 
+A. 852     B. 912     C. 952     D. 1 052 
+Correct answer: C. 952 
+Hint: 8 × 4 = 32 (2, carry 3); 3 × 4 = 12 plus 3 = 15 (5, carry 1); 2 × 4 = 8 plus 1 = 9. 
+Question 2 of 5 46 × 10 = ? 
+A. 46     B. 406     C. 460     D. 4 600 
+Correct answer: C. 460 
+Hint: Multiplying by 10 moves every digit one place to the left. 
+Question 3 of 5 In 48 × 23, what do you multiply first? 
+A. 48 × 2     B. 48 × 3     C. 48 × 23     D. 4 × 2 
+Correct answer: B. 48 × 3 
+Hint: Start with the ones digit of the multiplier. 
+Question 4 of 5 3 240 + 648 = ? 
+A. 3 788     B. 3 888     C. 3 898     D. 3 988 
+Correct answer: B. 3 888 
+Question 5 of 5 In 675 × 19, the number 19 is made of how many tens and ones? 
+A. 1 ten, 9 ones     B. 9 tens, 1 one     C. 19 tens     D. 19 ones 
+Correct answer: A. 1 ten, 9 ones 
+C. How pupils progress 
+• Pupils who answer correctly show existing knowledge; pupils who answer incorrectly 
+receive an explanation after submitting. 
+• The app records which skills need review: multiplying by 1 digit, multiplying by 10, 
+partial products, and adding numbers. 
+• The diagnostic result is saved to the pupil’s session record (answers, score, response 
+status, time). 
+• All pupils continue to Learn regardless of score; pupils with 3 or more incorrect 
+answers receive extra hints and a recommended review before the game. 
+LEARN Screen title: 3–4 Digit × 2 Digit — Tutorial and Let’s Solve Together 
+Purpose: LEARN to multiply 3- to 4-digit numbers by 2-digit numbers. 
+Page 18 
+Time: 8–10 min 
+A. Screen layout and features 
+• Session 6 screen titled “3–4 digit × 2 digit” with a Tutorial and the “Let’s Solve 
+Together” section. The game is unlocked after the tutorial. 
+• Problems are shown in vertical form (675 on top, × 19 below), with two colored rows 
+for the partial products. 
+• Four tutorial pages: Break up the multiplier; First partial product (ones); Second 
+partial product (tens, with the placeholder zero); Add and check. Previous, Next, 
+Listen, language controls, and a progress bar are included. 
+• One comprehension question after each page; pupils may revisit any page. 
+• Provide the English │ Filipino switch (upper-right) and the Bilingual option as 
+described in the Overall Design Requirements; switching languages must not reset 
+answers, score, current page/question, selections, simulation values, or progress. 
+B. Lesson content 
+Worked example 675 × 19. Page 1: 19 = 9 ones + 1 ten. Page 2: 675 × 9 = 6 075 (first 
+partial product). Page 3: 675 × 10 = 6 750 (second partial product; write a 0 in the ones 
+place first, then multiply by the tens digit 1). Page 4: add 6 075 + 6 750 = 12 825. 
+Estimate: 700 × 20 = 14 000, which is close to 12 825. 
+ 
+C. Let’s Solve Together 
+• The pupils work through 675 × 19 with the tutorial: drag the 0 placeholder, enter each 
+partial product, and add. 
+• Pupil-led example: 123 × 21 — 123 × 1 = 123; 123 × 20 = 2 460; total 2 583. 
+D. Comprehension check 
+Question 1 What is the second partial product in 123 × 21? 
+A. 123     B. 246     C. 2 460     D. 24 600 
+Correct answer: C. 2 460 
+Hint: The tens digit 2 means 20, so the row starts with a placeholder zero. 
+Feedback: Correct! 123 × 20 = 2 460. 
+EXPLORE Screen title: Partial Product Workshop — Build It, Shift It, Find It! 
+Purpose: EXPLORE partial products and the missing-digit idea. 
+Time: 8–10 min 
+A. Screen layout and features 
+Three stations: Partial Product Builder, Shift the Row, and Find the Missing Digit (warm
+up), with instructions, Check, Hint, and Reset on each. 
+Problems are shown in vertical form. Feedback is immediate but does not reveal the full 
+answer. 
+Provide the English │ Filipino switch (upper-right) and the Bilingual option as described in 
+the Overall Design Requirements; switching languages must not reset answers, score, 
+current page/question, selections, simulation values, or progress. 
+B. Interactive activity 1 — Partial Product Builder 
+Target 238 × 24. The pupil enters 238 × 4 = 952, then 238 × 20 = 4 760, then adds to get 
+5 712. 
+The app asks: What is the first partial product? What is the second? What is the sum? 
+C. Interactive activity 2 — Shift the Row 
+The pupil drags the second partial product into the correct position under the first, with the 
+placeholder 0 in the ones place, for 46 × 13 (138 and 460 → 598). 
+Hint: When you multiply by tens, the ones place of that row stays 0. 
+D. Interactive activity 3 — Find the Missing Digit (warm-up) 
+Example: 11_ × 12 = 1 368 with the missing digit in the ones place of the multiplicand 
+(answer 4, because 114 × 12 = 1 368). 
+Hint: First check the ones digit, then verify the whole product by multiplying both partial 
+products and adding them. A hint must narrow the answer to one digit, not leave two 
+possible candidates. 
+E. Guided discovery question 
+Ask: Why is there a zero at the end of the second partial product? Expected 
+understanding: the second row multiplies by tens, so its ones place must be 0. 
+ 
+Progress rule: all three stations must be attempted; incorrect attempts do not block 
+progress. 
+SIMULATE Screen title: Partial Product Lab 
+Purpose: SIMULATE how partial products change as the multiplicand and the 2-digit 
+Page 19 
+multiplier change. 
+Time: 8–10 min 
+A. Screen layout and features 
+A vertical problem appears with selectors for each digit of the 3- to 4-digit number and the 
+2-digit multiplier. 
+Two colored rows show the partial products; a Step button animates each row and then 
+the final addition. An estimate bar shows the rounded product. 
+Show an estimate bar and a reasonable-answer check. For the current 3- to 4-digit 
+multiplicands and 2-digit multipliers, products remain below 1 000 000; do not display an 
+unreachable warning. 
+Buttons: Try a Challenge, Show a Hint, Check My Answer, Reset Simulation. 
+Provide the English │ Filipino switch (upper-right) and the Bilingual option as described in 
+the Overall Design Requirements; switching languages must not reset answers, score, 
+current page/question, selections, simulation values, or progress. 
+B. Simulation activity — Make the Product 
+Target 675 × 19: the first row shows 6 075; the second row shows 6 750; the sum is 12 
+825. The pupil then changes the multiplier’s ones digit from 9 to 8 and sees only the first 
+row change (675 × 18 = 12 150). 
+The pupil changes the tens digit from 1 to 2 and sees the second row change (675 × 28 = 
+18 900). 
+C. Guided simulation challenges 
+Challenge 1: 123 × 21 = 2 583. 
+Challenge 2: 238 × 24 = 5 712. 
+Challenge 3: 1 248 × 23 = 28 704 (rows 3 744 and 24 960). 
+Challenge 4: Change one digit of the multiplier and describe which row changed. 
+Challenge 5: Explain how the estimate bar helps you decide if the answer is reasonable. 
+D. Learning feedback 
+The rows, the sum, and the answer boxes always agree. An incorrect row shows a hint 
+pointing to the digit being multiplied. 
+Design detail: the placeholder zero must always be shown in the second row. 
+PLAY Screen title: Find the Missing Number! 
+Purpose: PLAY a missing-digit game with 3- to 4-digit numbers multiplied by 2 digits. The 
+game is unlocked after the tutorial. 
+Time: 8–10 min 
+A. Screen layout and features 
+The problems are also shown in vertical form. A missing-digit game: “Find the missing 
+number.” One digit in the multiplicand is hidden, and the product is shown. 
+Ten items in five levels (two items each). Levels 1 and 2 use standard multiplication 
+problems so pupils practise the taught method before the missing-digit challenge. Levels 
+3–5 use missing-digit items. Hint, Submit Answer, Try Again, and Review Answers 
+buttons are available; the avatar, points, and progress bar are shown. 
+Provide the English │ Filipino switch (upper-right) and the Bilingual option as described in 
+the Overall Design Requirements; switching languages must not reset answers, score, 
+current page/question, selections, simulation values, or progress. 
+B. Game rules 
+Correct answer without a hint: 10 points. Correct answer after using a hint: 5 points. 
+Completing a level: 5 bonus points. 
+Incorrect answer: no points deducted; the pupil may try again unless the game rules 
+below say otherwise. 
+Points are awarded only after a submitted answer is checked, and only once per item; 
+repeated submissions must not give duplicate points. 
+All ten items must be attempted to finish the game. 
+C. Sample question and problem bank 
+Question 1 of 10 72__ × 16 = 11 568. Find the missing number. 
+A. 1     B. 3     C. 5     D. 8 
+Correct answer: B. 3 
+Hint: Try each choice and check the ones digit: __ × 6 must end in 8. 
+Feedback: Correct! 723 × 16 = 11 568. 
+2) 2_4 × 12 = 3 048 → 5 (254 × 12) 
+3) 3_6 × 14 = 5 264 → 7 (376 × 14) 
+4) 41_ × 23 = 9 499 → 3 (413 × 23) 
+5) 5_8 × 15 = 8 370 → 5 (558 × 15) 
+6) 6_2 × 21 = 12 642 → 0 (602 × 21) 
+7) 1 2_5 × 18 = 23 310 → 9 (1 295 × 18) 
+8) 2 4_6 × 25 = 61 150 → 4 (2 446 × 25) 
+9) 3 _08 × 32 = 99 456 → 1 (3 108 × 32) 
+10) 4 5_7 × 41 = 188 067 → 8 (4 587 × 41) 
+D. Final results screen 
+Total correct answers, points earned, and time used. 
+Badge: “Missing Digit Master” for completing the game. 
+Page 20 
+Skills mastered and skills to review, stated in simple, encouraging language (never 
+negative labels). 
+Buttons: Review Answers │ Try Again │ Continue to Sessions 7&8, subject to the app’s 
+learning progression rules. 
+Completion message — English: Congratulations, Missing Digit Master! You solved 
+bigger multiplication problems. 
+ 
+E. Assessment and feedback 
+Compare the diagnostic with the game results; errors are tagged as partial-product errors, 
+placeholder errors, or addition errors. 
+Pupils with placeholder errors return to Shift the Row in Explore before the group activity. 
+ 
+REVISED PLAY STRUCTURE — use standard products first, then missing-digit puzzles. 
+Level 1 (standard products): 124 × 12 = 1 488; 235 × 14 = 3 290. 
+Level 2 (include a multiplier ending in 0): 246 × 20 = 4 920; 315 × 30 = 9 450. 
+Levels 3–5: use the existing missing-digit items 5–10, after adding a worked missing-digit 
+example to Learn or Explore. 
+Worked example: 11_ × 12 = 1 368; the missing digit is 4 because 114 × 12 = 1 368. For 
+hints that leave more than one possible digit, give a second check using the 
+tens/hundreds place or the complete product. Keep the placeholder zero visible in the 
+tens partial-product row. 
+Week Weeks 7–8  
+Session Session 4 – Square Method 
+Learning 
+Competency 
+Chunk 
+The square method (a grid method) for multiplying numbers by 2-digit numbers 
+Learning 
+Objective 
+At the end of Session 4, the pupils should be able to: 
+a. Explain the steps of the square method (fill the boxes, add along the diagonals, read 
+the product) with at least 80% accuracy in a short assessment. 
+b. Complete a blank square-method grid and solve at least 4 out of 5 multiplication 
+problems using it. 
+c. Demonstrate persistence and active participation by completing the tutorial, using 
+hints when needed, and completing the activity respectfully. 
+DIAGNOSTIC / 
+PRE
+ASSESSMENT 
+Screen title: Grid Detective — Are You Ready for the Square? 
+Purpose: DISTINGUISH the pupils’ readiness (facts, tens and ones, adding by place 
+value) for the square method. 
+Time: 5–7 min 
+A. Screen layout and appearance 
+• Show the app logo, then the session screen opened from Enter → the Session menu. 
+• Display a white rounded question card with the title “Grid Detective”, the instruction 
+“Let’s see what you know before using the square!”, a five-question progress 
+indicator, and a score counter. 
+• Display one question at a time with four answer choices, a Hint button, and a Submit 
+Answer button. Do not reveal the correct answer before submission. 
+• After submission, show feedback explaining why the selected answer is correct or 
+incorrect, then enable Next Question. 
+• Provide the English │ Filipino switch (upper-right) and the Bilingual option as 
+described in the Overall Design Requirements; switching languages must not reset 
+answers, score, current page/question, selections, simulation values, or progress. 
+B. Diagnostic questions 
+Question 1 of 5 3 × 4 = ? 
+A. 7     B. 12     C. 14     D. 16 
+Correct answer: B. 12 
+Question 2 of 5 In 12, which digit is the tens digit? 
+A. 1     B. 2     C. 12     D. 0 
+Correct answer: A. 1 
+Question 3 of 5 9 + 4 = ? 
+A. 12     B. 13     C. 14     D. 15 
+Correct answer: B. 13 
+Page 21 
+Hint: Make 10 first: 9 + 1 = 10, then add 3 more. 
+Question 4 of 5 Write 09 as tens and ones. 
+A. 9 tens, 0 ones     B. 0 tens, 9 ones     C. 90 tens     D. 9 tens, 9 ones 
+Correct answer: B. 0 tens, 9 ones 
+Question 5 of 5 The number 31 has how many tens and how many ones? 
+A. 3 tens, 1 one     B. 1 ten, 3 ones     C. 31 tens     D. 3 ones, 1 ten 
+Correct answer: A. 3 tens, 1 one 
+C. How pupils progress 
+• Pupils who answer correctly show existing knowledge; pupils who answer incorrectly 
+receive an explanation after submitting. 
+• The app records which skills need review: basic facts, tens and ones, adding single 
+digits (including sums of 10 or more), and place value. 
+• The diagnostic result is saved to the pupil’s session record (answers, score, response 
+status, time). 
+• All pupils continue to Learn regardless of score; pupils with 3 or more incorrect 
+answers receive extra hints and a recommended review before the game. 
+LEARN Screen title: Square Method — Tutorial and Let’s Solve Together 
+Purpose: LEARN how the square method works. 
+Time: 8–10 min 
+A. Screen layout and features 
+Session 4 screen titled “Square Method” with a Tutorial and the “Let’s Solve Together” 
+section. A blank square-method grid is displayed with the digits 3, 1, 4, and 3 shown on 
+the slide for the pupils to work with. 
+Four tutorial pages: Draw the square; Multiply each box; Add along the diagonals; Read 
+the answer and check it. Previous, Next, Listen, language controls, and a progress bar 
+are included. 
+One comprehension question after each page; pupils may revisit any page. 
+Provide the English │ Filipino switch (upper-right) and the Bilingual option as described in 
+the Overall Design Requirements; switching languages must not reset answers, score, 
+current page/question, selections, simulation values, or progress. 
+B. How the square method works (tutorial content) 
+Example 23 × 12 = 276. Write 2 and 3 across the top, and 1 and 2 down the right side. 
+Each box is cut by a diagonal: the tens digit of the box’s product goes above the diagonal 
+and the ones digit goes below. 
+Box products: 2 × 1 = 02, 3 × 1 = 03, 2 × 2 = 04, 3 × 2 = 06. 
+Add the digits along each diagonal, starting from the lower right: 6; then 3 + 4 = 7; then 2 
+(plus the tens digits, which are all 0); the leftmost diagonal is 0. 
+Read the digits from left to right: 276. 
+Example with carrying (new Level 3 example): 52 × 43. Top: 5 and 2. Side: 4 and 3. 
+Boxes: 5 × 4 = 20, 2 × 4 = 08, 5 × 3 = 15, and 2 × 3 = 06. Diagonals from the lower right: 
+6; then 0 + 8 + 5 = 13, so write 3 and carry 1; then 0 + 2 + 1 + 1 = 4; then 2. Product: 2 
+236. 
+Check: estimate 52 × 43 ≈ 50 × 40 = 2 000 and compare with 2 236. Compare with the 
+standard partial-products method taught in Session 6. 
+C. Let’s Solve Together 
+The pupils walk through 23 × 12 with the tutorial: tap a box to reveal its product, tap a 
+diagonal to see its addition, then type the answer. 
+The pupil then fills a guided grid (the digits 3, 1, 4, and 3 shown on the slide) with hints on 
+each step. 
+D. Comprehension check 
+Question 1 In the box for 3 × 4 = 12, where does the 1 go? 
+A. Below the diagonal     B. Above the diagonal     C. Outside the box     D. In the top row 
+Correct answer: B. Above the diagonal 
+Hint: The tens digit goes above the diagonal. 
+Feedback: Correct! The tens digit (1) goes above the diagonal and the ones digit (2) 
+below. 
+EXPLORE Screen title: Build the Grid, Fill the Boxes, Add the Diagonals! 
+Purpose: EXPLORE the structure of the square method step by step. 
+Time: 8–10 min 
+A. Screen layout and features 
+Three stations: Build the Grid, Fill the Boxes, and Add the Diagonals, with instructions, 
+Check, Hint, and Reset on each. 
+Immediate feedback without revealing the full answer; pupils may retry. 
+Provide the English │ Filipino switch (upper-right) and the Bilingual option as described in 
+the Overall Design Requirements; switching languages must not reset answers, score, 
+Page 22 
+current page/question, selections, simulation values, or progress. 
+B. Interactive activity 1 — Build the Grid 
+The first grid is 21 × 32: the pupil places digits 2 and 1 across the top and 3 and 2 down 
+the side of the grid. The first grid and answer key must use the same digits. 
+The app asks: How many boxes are needed? (4) Which digits go on top? Which go on 
+the side? 
+C. Interactive activity 2 — Fill the Boxes 
+For 21 × 32 the pupil types each box product with tens and ones: 06, 03, 04, 02. 
+A wrong box is highlighted with a hint: “Multiply the digit at the top by the digit at the side.” 
+D. Interactive activity 3 — Add the Diagonals 
+The pupil taps each diagonal and types its sum: 2; then 0 + 3 + 4 = 7; then 0 + 0 + 6 = 6; 
+then 0. The product reads 672. 
+For 34 × 12, one diagonal sums to 10, so the pupil writes 0 and carries 1 (product 408). 
+E. Guided discovery question 
+Ask: Why do we add along the diagonals? Expected understanding: boxes on the same 
+diagonal have the same place value. 
+ 
+Progress rule: all three stations must be attempted; incorrect attempts do not block 
+progress. 
+SIMULATE Screen title: Square Method Lab 
+Purpose: SIMULATE how the grid changes with different numbers and compare it with the 
+standard method. 
+Time: 8–10 min 
+A. Screen layout and features 
+A grid appears in the center. Number selectors set the digits of the two numbers (2 digits 
+× 2 digits, or 3 digits × 2 digits), and the grid resizes to match. 
+Step buttons reveal one box or one diagonal at a time; a Compare button shows the 
+same problem in vertical (standard) form beside the grid. 
+Buttons: Try a Challenge, Show a Hint, Check My Answer, Reset Simulation. 
+Provide the English │ Filipino switch (upper-right) and the Bilingual option as described in 
+the Overall Design Requirements; switching languages must not reset answers, score, 
+current page/question, selections, simulation values, or progress. 
+B. Simulation activity — Same Answer, Two Ways 
+Start with 23 × 12 and run the grid to read 276; press Compare to see 23 × 2 = 46 and 23 
+× 10 = 230, which add to 276. 
+Then change the top digits to 5 and 2 and the side digits to 4 and 3 (52 × 43) to see a 
+carry in a diagonal and the product 2 236. 
+C. Guided simulation challenges 
+Challenge 1: 21 × 32 = 672. 
+Challenge 2: 34 × 12 = 408 (one carry). 
+Challenge 3: 45 × 26 = 1 170 (a carry in one diagonal; boxes 08, 10, 24, 30). 
+Challenge 4: 132 × 24 = 3 168 (3 columns × 2 rows). 
+Challenge 5: Choose your own numbers, predict the number of boxes, and explain how 
+you checked the product. 
+D. Learning feedback 
+The app keeps grid, standard method, and answer in agreement; an incorrect box shows 
+a hint and allows another attempt. 
+Design detail: tens digits always go above the diagonal and ones digits below. 
+PLAY Screen title: Square Method Challenge — Fill the Boxes! 
+Purpose: PLAY an activity in which pupils complete blank square-method grids and have 
+their answers checked. 
+Time: 8–10 min 
+A. Screen layout and features 
+A blank square-method grid is displayed with the digits to use (2, 1, 3, and 2 for the first 
+grid, 21 × 32). The pupil fills in the empty boxes on the screen: each box product, each 
+diagonal sum, and the final product. 
+The pupil’s answers are checked after completing the grid. Five grids, one per level, from 
+no carrying to bigger numbers. 
+Hint, Check, Try Again, and Review Answers buttons are available; the avatar, points, 
+and progress bar are shown. 
+Provide the English │ Filipino switch (upper-right) and the Bilingual option as described in 
+the Overall Design Requirements; switching languages must not reset answers, score, 
+current page/question, selections, simulation values, or progress. 
+B. Game rules 
+Correct answer without a hint: 10 points. Correct answer after using a hint: 5 points. 
+Completing a level: 5 bonus points. 
+Incorrect answer: no points deducted; the pupil may try again unless the game rules 
+below say otherwise. 
+Points are awarded only after a submitted answer is checked, and only once per item; 
+repeated submissions must not give duplicate points. 
+Page 23 
+All five grids must be attempted to finish. 
+C. Grids (answer key) 
+Level 1: 21 × 32 — boxes 06 | 03 / 04 | 02 — product 672. 
+Level 2: 34 × 12 — boxes 03 | 04 / 06 | 08 — product 408. 
+Level 3: 52 × 43 (digits 5, 2, 4, 3) — boxes 20 | 08 / 15 | 06 — product 2 236. 
+Level 4: 45 × 26 — boxes 08 | 10 / 24 | 30 — product 1 170. 
+Level 5: 132 × 24 — boxes 02 | 06 | 04 / 04 | 12 | 08 — product 3 168. 
+Question for every grid: Fill in the blank square-method grid using the given digits. Then 
+answer: What is the product? 
+D. Final results screen 
+Total correct answers, points earned, and time used. 
+Badge: “Square Method Star” for completing the game. 
+Skills mastered and skills to review, stated in simple, encouraging language (never 
+negative labels). 
+Buttons: Review Answers │ Try Again │ Continue to Session 5, subject to the app’s 
+learning progression rules. 
+Completion message — English: Congratulations, Square Method Star! You solved 
+multiplication using the square method. 
+ 
+E. Assessment and feedback 
+Compare the diagnostic with the Play results; the results screen shows whether errors 
+were in box products, diagonal sums, or carrying. 
+Pupils with box-product errors revisit the multiplication table; pupils with diagonal errors 
+return to Add the Diagonals in Explore. 
+Week Weeks 7–8  
+Session Sessions 7&8 – Group Activity (Easy, Average, Hard) 
+Learning 
+Competency 
+Chunk 
+Mixed multiplication with and without regrouping of 2- to 3-digit numbers by 2-digit 
+numbers (products up to 1 000 000) 
+Learning 
+Objective 
+At the end of Sessions 7&8, the pupils should be able to: 
+a. Multiply 2- to 3-digit numbers by 2-digit numbers, with and without regrouping, with 
+products up to 1 000 000, with at least 80% accuracy in each group level. 
+b. Work with a group to solve problems: complete the Easy and Average levels (20 
+items each) and the Hard level (20 items). 
+c. Demonstrate cooperation and perseverance by sharing roles, checking each other’s 
+work, using hints when needed, and respecting group members. 
+DIAGNOSTIC / 
+PRE
+ASSESSMENT 
+Screen title: Multiplication Detective — Are You Ready to Work as a Team? 
+Purpose: DISTINGUISH the pupils’ readiness for 2-digit multipliers and mixed problems 
+before the group activity. Each pupil answers individually. 
+Time: 5–7 min 
+A. Screen layout and appearance 
+• Show the app logo, then the session screen opened from Enter → the Session menu. 
+• Display a white rounded question card with the title “Multiplication Detective”, the 
+instruction “Let’s see how ready you are for the group challenge!”, a five-question 
+progress indicator, and a score counter. 
+• Display one question at a time with four answer choices, a Hint button, and a Submit 
+Answer button. Do not reveal the correct answer before submission. 
+• After submission, show feedback explaining why the selected answer is correct or 
+incorrect, then enable Next Question. 
+• Provide the English │ Filipino switch (upper-right) and the Bilingual option as 
+described in the Overall Design Requirements; switching languages must not reset 
+answers, score, current page/question, selections, simulation values, or progress. 
+B. Diagnostic questions 
+Question 1 of 5 31 × 12 = ? 
+A. 342     B. 372     C. 382     D. 412 
+Correct answer: B. 372 
+Hint: 31 × 2 = 62 and 31 × 10 = 310. 
+Question 2 of 5 24 × 15 = ? 
+A. 320     B. 340     C. 360     D. 380 
+Page 24 
+Correct answer: C. 360 
+Hint: 24 × 5 = 120 and 24 × 10 = 240. 
+Question 3 of 5 What is the first partial product of 48 × 23? 
+A. 96     B. 144     C. 960     D. 1 104 
+Correct answer: B. 144 
+Hint: Multiply 48 by the ones digit, 3. 
+Question 4 of 5 Which product is greater than 1 000? 
+A. 12 × 20     B. 30 × 30     C. 21 × 31     D. 45 × 25 
+Correct answer: D. 45 × 25 
+Hint: Estimate each: 45 × 25 is about 40 × 25 = 1 000 plus 5 × 25. 
+Feedback: Correct! 45 × 25 = 1 125. 
+Question 5 of 5 About how much is 312 × 29? 
+A. 900     B. 9 000     C. 90 000     D. 6 000 
+Correct answer: B. 9 000 
+Hint: Round to 300 × 30. 
+C. How pupils progress 
+• Pupils who answer correctly show existing knowledge; pupils who answer incorrectly 
+receive an explanation after submitting. 
+• The app records which skills need review: partial products, multiplication with and 
+without regrouping, estimation, and checking answers. 
+• The diagnostic result is saved to the pupil’s session record (answers, score, response 
+status, time). 
+• All pupils continue to Learn regardless of score; pupils with 3 or more incorrect 
+answers receive extra hints and a recommended review before the game. 
+ 
+LEARN Screen title: Group Activity — Ready, Set, Multiply! (One-Screen Recap) 
+Purpose: ORIENT the pupils to the group activity and recap the steps they already 
+learned. There is no tutorial here, because the activities are already a mix of what was 
+learned in Sessions 1–6. 
+Time: 8–10 min 
+A. Screen layout and features 
+Group Activity screen titled “Group activity” with three level buttons: Easy, Average, and 
+Hard. No tutorial button is shown. 
+A one-screen Recap Card (optional; can be skipped by tapping Start) lists the steps: 1) 
+Write the problem in vertical form. 2) Multiply by the ones digit (carry when 10 or more). 3) 
+Multiply by the tens digit (write the placeholder 0). 4) Add the partial products. 5) Check 
+by estimating. 
+Group setup panel: group name, 3 to 4 members, and role cards (Reader, Solver, 
+Checker, Recorder). Roles rotate every five items. 
+The activity is saved to a group record and to each pupil’s record (items answered, hints 
+used, role taken). 
+Provide the English │ Filipino switch (upper-right) and the Bilingual option as described in 
+the Overall Design Requirements; switching languages must not reset answers, score, 
+current page/question, selections, simulation values, or progress. 
+B. Group rules shown on the screen 
+Roles rotate after every five items in Easy, Average, and Hard. The Reader reads the 
+problem aloud; the Solver writes the steps; the Checker estimates and checks; the 
+Recorder enters the group’s answer. In a group of three, the Recorder also reads. The 
+same rule applies in Learn, Explore, Simulate, and Play. 
+Agree on one answer before pressing Check My Answer. Use polite words and listen to 
+each other’s ideas. 
+ 
+C. Quick check 
+Question 1 In 48 × 23, why is there a 0 in the ones place of the second partial product? 
+A. It is a mistake     B. We are multiplying by 20 (tens)     C. Because 8 is even     D. To 
+make the answer bigger 
+Correct answer: B. We are multiplying by 20 (tens) 
+Hint: The tens digit of the multiplier means tens. 
+Feedback: Correct! The second row multiplies by the tens digit, so a placeholder 0 is 
+written first. 
+EXPLORE Screen title: Group Warm-Up — Sort It, Estimate It, Check It! 
+Page 25 
+Purpose: EXPLORE the mix of problems as a team before the leveled activities. 
+Time: 8–10 min 
+A. Screen layout and features 
+• Three short team stations: Sort the Problems, Estimate First, and Team Check, each 
+with instructions, Check, Hint, and Reset. Group members share one screen or pass 
+the device. 
+• Feedback is immediate but does not reveal the full solution; the group may retry. 
+• Provide the English │ Filipino switch (upper-right) and the Bilingual option as 
+described in the Overall Design Requirements; switching languages must not reset 
+answers, score, current page/question, selections, simulation values, or progress. 
+B. Interactive activity 1 — Sort the Problems 
+• The group sorts cards into With Regrouping and Without Regrouping: 23 × 12 = 276 
+(without); 21 × 14 = 294 (without); 15 × 22 = 330 (with); 27 × 16 = 432 (with); 123 × 
+12 = 1 476 (without); 233 × 29 = 6 757 (with). 
+• Hint: Check each digit product and each column sum. Does any reach 10 or more? 
+C. Interactive activity 2 — Estimate First 
+• The group rounds and estimates before solving: 27 × 25 ≈ 30 × 25 = 750 (exact 675); 
+329 × 27 ≈ 330 × 30 = 9 900 (exact 8 883). 
+• The group then picks the exact answer closest to the estimate from three choices. 
+D. Interactive activity 3 — Team Check 
+• The Solver’s worked problem is shown to the Checker, who finds the error: 36 × 16 = 
+252 (the placeholder 0 was missing in the second row; correct product 576). 
+• A checklist is used: Did we multiply by ones? Did we write the placeholder? Did we 
+add correctly? Is the answer close to the estimate? 
+E. Guided discovery question 
+• Ask: How did working as a team help you find mistakes? Expected understanding: 
+checking each other’s work and estimating catch errors. 
+ 
+Progress rule: all three stations must be attempted; incorrect attempts do not block 
+progress. 
+SIMULATE Screen title: Group Workshop — Easy and Average Levels 
+Purpose: SIMULATE solving problems together. Pupils work in groups on the Easy and 
+Average levels. The activities are mixed with and without regrouping, using 2–3 digit 
+numbers multiplied by 2-digit numbers. 
+Time: Easy: 8–10 min; Average: 8–10 min (two sessions of play may be used) 
+A. Screen layout and features 
+After tapping Easy or Average, the screen shows the item number (for example “Item 7 of 
+20”), the problem in vertical form (for example 27 over × 16), boxes for the first partial 
+product, the second partial product, and the final answer, and the role card of the current 
+Solver. 
+Buttons: Check My Answer, Show a Hint (the group’s hints are counted), Next Item, and 
+Reset Item. A team progress bar shows items completed. 
+Easy has 20 items and Average has 20 items; the item banks are in Annex A and Annex 
+B of this document. 
+Level mix — Easy: 2-digit × 2-digit, mostly without regrouping, with a few simple 
+regrouping items. Average: 3-digit × 2-digit without regrouping and 2- to 3-digit × 2-digit 
+with regrouping. 
+Each group sees its own score only; the teacher sees all groups on a Teacher View 
+screen. 
+Provide the English │ Filipino switch (upper-right) and the Bilingual option as described in 
+the Overall Design Requirements; switching languages must not reset answers, score, 
+current page/question, selections, simulation values, or progress. 
+B. Simulation activity — Solve Together 
+Sample group item (Easy): 24 × 12. The Reader reads it; the Solver writes 24 × 2 = 48 
+and 24 × 10 = 240; the Checker estimates 24 × 12 ≈ 20 × 12 = 240 (a little more); the 
+Recorder enters 288. 
+Sample group item (Average): 233 × 29. 233 × 9 = 2 097; 233 × 20 = 4 660; sum 6 757; 
+estimate 230 × 30 = 6 900, close to 6 757. 
+C. Guided group tasks 
+Task 1: Complete items 1–5 with the assigned roles; roles rotate after item 5. The 
+Checker must estimate before the answer is entered. 
+Task 2: After item 10, swap screens with another group and find any errors in the other 
+group’s worked steps. 
+Page 26 
+Task 3: Choose one regrouping item and write in words where carrying happened. 
+Task 4: Finish all 20 items, then review the items answered incorrectly and fix them with 
+the Hint. 
+Task 5: Each member writes one sentence about what the group did well. 
+D. Learning feedback 
+If the answer is wrong, the app highlights which row (first partial product, second partial 
+product, or sum) has an error, gives a hint, and lets the group try again. 
+If the group’s hints are used often, the app suggests reviewing the related session (for 
+example Session 3 for carrying, Session 6 for the placeholder 0). 
+Design detail: the app should assess each step (setup, partial products, sum, and 
+estimate check), not only the final answer. 
+PLAY Screen title: Group Challenge — Hard Level 
+Purpose: PLAY the Hard level as a group. It is also mixed, with and without regrouping, 
+using 2–3 digit numbers multiplied by 2-digit numbers, with products up to 1 000 000. 
+Time: 15–20 minutes per level; split each 20-item level into two sittings of 10 items when 
+needed. 
+A. Screen layout and features 
+Hard is chosen from the Easy, Average, and Hard buttons. The Hard level has 20 items 
+(see Annex C). Problems appear in vertical form. 
+Four rounds of five items; roles rotate after every five items in all levels. The team earns 
+points together, and the screen shows team points, round, and a progress bar. 
+Every item has Hint, Check My Answer, and Next Item buttons; Try Again is available on 
+incorrect items; Review Answers is available at the end. 
+Provide the English │ Filipino switch (upper-right) and the Bilingual option as described in 
+the Overall Design Requirements; switching languages must not reset answers, score, 
+current page/question, selections, simulation values, or progress. 
+B. Game rules 
+Correct answer without a hint: 10 points. Correct answer after using a hint: 5 points. 
+Completing a level: 5 bonus points. 
+Incorrect answer: no points deducted; the pupil may try again unless the game rules 
+below say otherwise. 
+Points are awarded only after a submitted answer is checked, and only once per item; 
+repeated submissions must not give duplicate points. 
+Round bonus: 5 extra points when a round is completed with every member having taken 
+a role. Team points are saved to every member’s record. 
+C. Example game items (Hard) 
+Item 1 of 20 326 × 18 = ? 
+A. 5 468     B. 5 868     C. 6 568     D. 7 868 
+Correct answer: B. 5 868 
+Hint: 326 × 8 = 2 608 and 326 × 10 = 3 260. 
+Feedback: Correct! 2 608 + 3 260 = 5 868. 
+Item 2 of 20 497 × 26 = ? 
+A. 12 322     B. 12 822     C. 12 922     D. 13 922 
+Correct answer: C. 12 922 
+Hint: 497 × 6 = 2 982 and 497 × 20 = 9 940. 
+Feedback: Correct! 2 982 + 9 940 = 12 922. 
+Item 3 of 20 302 × 31 = ? 
+A. 9 062     B. 9 362     C. 9 632     D. 9 962 
+Correct answer: B. 9 362 
+Hint: This one needs no regrouping: 302 × 1 = 302 and 302 × 30 = 9 060. 
+Feedback: Correct! 302 + 9 060 = 9 362. 
+Level progression: items 1–5 warm up (mostly without regrouping); items 6–20 all need 
+regrouping and get larger (the largest product in this bank is 55 216). 
+D. Final results screen 
+Total correct answers, points earned, and time used. 
+Badge: “Multiplication Masters” for completing the game. 
+Skills mastered and skills to review, stated in simple, encouraging language (never 
+negative labels). 
+Each member’s role record and the group’s hint count. 
+Buttons: Review Answers │ Try Again │ Finish Activity, subject to the app’s learning 
+progression rules. 
+Completion message — English: Congratulations, Multiplication Masters! Your team 
+solved the Hard level. 
+ 
+E. Assessment and feedback 
+The teacher uses the Easy, Average, and Hard scores with the diagnostic to check 
+improvement; a group at or above 80% on a level is ready to move on. 
+Groups below 80% on the Hard level are recommended to review the partial-product and 
+carrying sessions (Sessions 3 and 6) and the Group Warm-Up before trying again. 
+Individual pupils whose errors repeat in the same step get a targeted practice set in the 
+Page 27 
+matching session. 
+ 
+REVISED HARD-LEVEL SAMPLES — these must match Annex C exactly. 
+Item 1: 211 × 13 = 2 743 (partial products: 633 and 2 110). 
+Item 2: 111 × 42 = 4 662 (partial products: 222 and 4 440). 
+Item 6: 397 × 31 = 12 307 (partial products: 11 910 and 397). 
+Use the matching Annex C item numbers and answer keys; do not use the previous 
+examples 326 × 18, 497 × 26, or 302 × 31 as Annex C samples. 
+ 
+INDIVIDUAL EXIT TICKET: After the group challenge, each pupil independently solves 
+one multiplication item and identifies where regrouping or the placeholder zero is needed. 
+Store the pupil result separately from the group score so the teacher can identify 
+individual support needs. 
+No. Problem Answer Regrouping? 
+1 14 × 14 196 With regrouping 
+2 16 × 13 208 With regrouping 
+3 21 × 13 273 Without regrouping 
+4 23 × 12 276 Without regrouping 
+5 22 × 13 286 Without regrouping 
+6 24 × 12 288 Without regrouping 
+7 21 × 14 294 Without regrouping 
+8 23 × 13 299 Without regrouping 
+9 31 × 12 372 Without regrouping 
+10 21 × 18 378 With regrouping 
+11 32 × 12 384 Without regrouping 
+12 21 × 21 441 Without regrouping 
+13 36 × 16 576 With regrouping 
+14 25 × 25 625 With regrouping 
+15 32 × 21 672 Without regrouping 
+16 31 × 22 682 Without regrouping 
+17 34 × 21 714 With regrouping 
+18 41 × 21 861 Without regrouping 
+19 42 × 21 882 Without regrouping 
+20 32 × 31 992 Without regrouping 
+Annex B — Average level (20 items) 
+No. Problem Answer Regrouping? 
+1 57 × 16 912 With regrouping 
+2 68 × 18 1 224 With regrouping 
+3 78 × 18 1 404 With regrouping 
+4 38 × 38 1 444 With regrouping 
+5 123 × 12 1 476 Without regrouping 
+6 75 × 32 2 400 With regrouping 
+7 65 × 37 2 405 With regrouping 
+8 135 × 19 2 565 With regrouping 
+9 222 × 13 2 886 Without regrouping 
+10 101 × 31 3 131 Without regrouping 
+Page 28 
+No. Problem Answer Regrouping? 
+11 211 × 15 3 165 With regrouping 
+12 101 × 35 3 535 Without regrouping 
+13 301 × 12 3 612 Without regrouping 
+14 122 × 31 3 782 Without regrouping 
+15 137 × 28 3 836 With regrouping 
+16 203 × 31 6 293 Without regrouping 
+17 183 × 35 6 405 With regrouping 
+18 301 × 22 6 622 Without regrouping 
+19 233 × 29 6 757 With regrouping 
+20 445 × 33 14 685 With regrouping 
+Annex C — Hard level (20 items) 
+No. Problem Answer Regrouping? 
+1 211 × 13 2 743 Without regrouping 
+2 111 × 42 4 662 Without regrouping 
+3 221 × 22 4 862 Without regrouping 
+4 501 × 13 6 513 With regrouping 
+5 401 × 22 8 822 Without regrouping 
+6 397 × 31 12 307 With regrouping 
+7 432 × 31 13 392 With regrouping 
+8 532 × 31 16 492 With regrouping 
+9 294 × 73 21 462 With regrouping 
+10 339 × 71 24 069 With regrouping 
+11 335 × 73 24 455 With regrouping 
+12 474 × 63 29 862 With regrouping 
+13 658 × 48 31 584 With regrouping 
+14 425 × 77 32 725 With regrouping 
+15 491 × 77 37 807 With regrouping 
+16 486 × 79 38 394 With regrouping 
+17 714 × 66 47 124 With regrouping 
+18 819 × 58 47 502 With regrouping 
+19 829 × 58 48 082 With regrouping 
+20 812 × 68 55 216 With regrouping
