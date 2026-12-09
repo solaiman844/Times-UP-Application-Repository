@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="assets/logo.png" width="150" alt="Times UP Logo">
+  <img src="assets/images/app-icon.png" width="150" alt="Times UP Logo">
 
   # TIMES UP!
 
