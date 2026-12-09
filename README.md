@@ -1,23 +1,93 @@
-# math_world
 
-A new Flutter project.
+<div align="center">
 
-The student app starts at `lib/main.dart`. The separate Windows teacher app
-starts at `lib/teacher_main.dart` and saves Supabase downloads locally for
-offline review. See [Teacher desktop setup and packaging](docs/TEACHER_DESKTOP.md).
+  <img src="assets/logo.png" width="150" alt="Times UP Logo">
 
-## Getting Started
+  # TIMES UP!
 
-This project is a starting point for a Flutter application.
+  ### Interactive Mathematics Learning Application
 
-A few resources to get you started if this is your first Flutter project:
+  *Learn. Play. Multiply.*
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+  ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+  ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+  ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-"# Times-UP-Application-Repository" 
-"# Times-UP-Application-Repository" 
+  [Overview](#overview) •
+  [Features](#features) •
+  [Screenshots](#screenshots) •
+  [Installation](#installation)
+
+</div>
+
+---
+
+## Overview
+
+Times UP is an interactive educational application
+designed to enhance learners' mathematics skills
+through engaging game-based learning activities.
+
+## Features
+
+- Interactive mathematics activities
+- Time-based challenges
+- User-friendly interface
+- Learning progress monitoring
+- Engaging educational gameplay
+
+## Screenshots
+
+<div align="center">
+  <img src="screenshots/home.png" width="220">
+  <img src="screenshots/game.png" width="220">
+  <img src="screenshots/results.png" width="220">
+</div>
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Flutter | Application development |
+| Dart | Programming language |
+| GitHub | Version control |
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/solaiman844/Times-UP-Application-Repository.git
+```
+
+Install dependencies:
+
+```bash
+flutter pub get
+```
+
+Run the application:
+
+```bash
+flutter run
+```
+
+## Development Team
+
+- Developer 1
+- Developer 2
+- Developer 3
+
+## Acknowledgments
+
+Developed for educational and academic research purposes.
+
+---
+
+<div align="center">
+
+  Made with ❤️ for Education
+
+  **TIMES UP!**
+
+</div>
