@@ -39,9 +39,9 @@ through engaging game-based learning activities.
 ## Screenshots
 
 <div align="center">
-  <img src="assets/images/3.png" width="220">
-  <img src="assets/images/2.png" width="220">
-  <img src="assets/images/1.png" width="220">
+  <img src="assets/images/3.jpg" width="220">
+  <img src="assets/images/2.jpg" width="220">
+  <img src="assets/images/1.jpg" width="220">
 </div>
 
 ## Technologies Used
