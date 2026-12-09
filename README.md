@@ -74,9 +74,11 @@ flutter run
 
 ## Development Team
 
-- Developer 1
-- Developer 2
-- Developer 3
+- Sarip, Solaiman III E.
+- Abarquez, Sherom E.
+- Lagulao, Zyza
+- Balaod, Florenith
+- Casido, Trycee
 
 ## Acknowledgments
 
